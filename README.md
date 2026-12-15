@@ -1,127 +1,113 @@
-<!-- Hero Banner -->
+<!-- Header -->
 <div align="center">
-  <a href="https://agrimdev.vercel.app/">
-    <img src="./assets/header.svg" width="100%" alt="Agrim Gupta — Full-Stack Systems & AI Engineer" />
-  </a>
+
+```
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║          > Hello, World! — I'm Agrim Gupta_               ║
+║            Full Stack Developer & AI Tinkerer             ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+```
+
+*B.Tech CSE @ JSSATE, Noida · SDE Intern @ Kartavya Technology*
+
+[![Portfolio](https://img.shields.io/badge/◈_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://agrimdev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/◈_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/agrim-gupta08/)
+[![Medium](https://img.shields.io/badge/◈_Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@agrimgupta0805)
+[![Gmail](https://img.shields.io/badge/◈_Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agrimgupta8105@gmail.com)
+
 </div>
 
-<br/>
+---
 
-<!-- Monochrome Navigation Dock -->
-<div align="center">
-  <a href="https://agrimdev.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/agrim-gupta08/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="https://medium.com/@agrimgupta0805">
-    <img src="https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=38bdf8" alt="Medium" />
-  </a>&nbsp;
-  <a href="mailto:agrimgupta8105@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
-  </a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=agrim08&style=for-the-badge&color=0d1117&label=VIEWS&labelColor=161b22" alt="Profile Views" />
-</div>
-
-<br/>
-
-<!-- Overview & Experience Grid -->
-<table>
-  <tr>
-    <td width="52%" valign="top">
-      <h3><code>01 /</code> Engineering Focus</h3>
-      <p>
-        I architect resilient backend systems, asynchronous microservices, and applied generative AI products—focused on clean data pipelines, low-latency APIs, and production reliability.
-      </p>
-      <ul>
-        <li><b>Systems &amp; Backend:</b> Event-driven APIs, Redis/BullMQ queues, CI/CD automation, and containerized AWS deployments.</li>
-        <li><b>Applied AI &amp; RAG:</b> Vector ingestion pipelines (<code>pgvector</code>, Pinecone), agentic workflows, and LLM evaluation tooling.</li>
-        <li><b>Writing:</b> Documenting engineering trade-offs and system internals on <a href="https://medium.com/@agrimgupta0805">Medium</a>.</li>
-      </ul>
-    </td>
-    <td width="48%" valign="top">
-      <h3><code>02 /</code> Experience &amp; Background</h3>
-      <ul>
-        <li>
-          <b>SDE Intern · Quensulting AI</b><br/>
-          <sub>Asynchronous microservices, live recording pipelines, Whisper/GPT-4o &amp; pgvector RAG tutor</sub>
-        </li>
-        <li>
-          <b>SDE Intern · Dental Stack</b><br/>
-          <sub>Architected an end-to-end B2B web platform for aligner practitioner workflows</sub>
-        </li>
-        <li>
-          <b>SDE Intern · Kartavya Technology</b><br/>
-          <sub>Microservice features deployed on AWS ECS &amp; Fargate infrastructure</sub>
-        </li>
-        <li>
-          <b>B.Tech CSE · JSSATE, Noida</b><br/>
-          <sub>Systems engineering, neural network internals &amp; competitive DSA</sub>
-        </li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Featured Systems -->
-<h3><code>03 /</code> Selected Systems</h3>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://querymind-three.vercel.app"><b>QueryMind</b></a> &nbsp;<sub><code>LIVE</code></sub><br/>
-      <sub>AI-native database IDE &amp; text-to-SQL engine featuring Fernet-encrypted credentials, DML/DDL injection guards, SSE streaming, and a prompt-to-ERD canvas.</sub>
-      <br/><br/>
-      <code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Gemini AI</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/agrim08/cicd-engine"><b>CI/CD Engine</b></a> &nbsp;<sub><code>REPO</code></sub><br/>
-      <sub>Automated software build, pipeline orchestration, and deployment engine engineered for deterministic release workflows and container isolation.</sub>
-      <br/><br/>
-      <code>Go</code> <code>Docker</code> <code>Linux</code> <code>DevOps</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ownyourcode.vercel.app"><b>OwnYourCode</b></a> &nbsp;<sub><code>LIVE</code></sub><br/>
-      <sub>RAG-powered codebase comprehension and repository mapping platform designed to trace architecture and verify developer understanding of AI-generated code.</sub>
-      <br/><br/>
-      <code>Next.js</code> <code>LangChain</code> <code>Pinecone</code> <code>Gemini AI</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/agrim08/DevMate"><b>DevMate</b></a> &nbsp;<sub><code>REPO</code></sub><br/>
-      <sub>Multi-instance real-time developer networking and team-matching platform backed by Redis pub/sub adapters and persistent WebSocket state.</sub>
-      <br/><br/>
-      <code>Node.js</code> <code>MongoDB</code> <code>Redis</code> <code>Socket.io</code>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Tech Stack -->
-<h3><code>04 /</code> Technical Stack</h3>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cpp,react,nextjs,tailwind,redux,figma&theme=dark&perline=10" alt="Languages and Frontend" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis,docker,aws,nginx,linux&theme=dark&perline=10" alt="Backend, Data and Infrastructure" />
-</div>
-
-<br/>
-
-<details>
-<summary><code>$ cat stack.json</code> — View structured environment spec</summary>
+## `$ cat tech_stack.json`
 
 ```json
 {
-  "languages"  : [ "TypeScript", "JavaScript", "Python", "Go", "C++", "SQL" ],
-  "frontend"   : [ "Next.js", "React", "Tailwind CSS", "shadcn/ui", "Redux" ],
-  "backend"    : [ "FastAPI", "Node.js", "Express.js", "Gin", "WebRTC / LiveKit" ],
-  "data_queue" : [ "PostgreSQL", "pgvector", "MongoDB", "Redis", "BullMQ", "Supabase" ],
-  "ai_systems" : [ "LangChain", "LangGraph", "OpenAI APIs", "Gemini API", "Pinecone" ],
-  "infra_ops"  : [ "Docker", "AWS (EC2, ECS, S3, SES)", "NGINX", "GitHub Actions", "Sentry" ]
+  "languages"  : [ "JavaScript", "TypeScript", "Python" ],
+  "frontend"   : [ "React", "Next.js", "Redux", "shadcn/ui", "Tailwind CSS" ],
+  "backend"    : [ "Node.js", "Express.js", "Flask" ],
+  "databases"  : [ "MongoDB", "PostgreSQL" ],
+  "ai_ml"      : [ "LangChain", "LLMs", "Jupyter" ]
 }
+```
+
+<details>
+<summary><b>↳ View as Badges</b></summary>
+<br/>
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white&style=flat)
+![Redux](https://img.shields.io/badge/-Redux-764ABC?logo=redux&logoColor=white&style=flat)
+![Shadcn](https://img.shields.io/badge/-shadcn-000000?logo=react&logoColor=white&style=flat)
+![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white&style=flat)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white&style=flat)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat)
+![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white&style=flat)
+
+**AI / ML**
+
+![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white&style=flat)
+![LLMs](https://img.shields.io/badge/-LLMs-FF6F61?logo=openai&logoColor=white&style=flat)
+![LangChain](https://img.shields.io/badge/-LangChain-FF6F61?logo=openai&logoColor=white&style=flat)
+
+</details>
+
+---
+
+## `$ cat tools.config`
+
+```
+┌──────────────────────┬──────────────────────┬──────────────────────┐
+│   Testing & APIs     │  Design & Collab     │   Cloud & Services   │
+├──────────────────────┼──────────────────────┼──────────────────────┤
+│  ◦ Postman           │  ◦ Figma             │  ◦ Firebase          │
+│  ◦ Sentry            │  ◦ Git               │  ◦ AWS               │
+└──────────────────────┴──────────────────────┴──────────────────────┘
+```
+
+---
+
+## `$ git log --oneline --me`
+
+```diff
++ [ACTIVE]  Building SaaS app backend with Node.js
++ [ACTIVE]  Deep-diving into Generative AI & Agentic systems
+~ [ALWAYS]  Writing tech articles on Medium
+```
+
+> 💬 **Ask me about:** MERN · Next.js · DevOps · Microservices · Generative AI · Agentic AI
+
+---
+
+## `$ gh stats --user agrim08`
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=agrim08&theme=dark&border_radius=5&hide_border=true)](https://git.io/streak-stats)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=agrim08&layout=compact&theme=vision-friendly-dark&hide_border=true)](https://github.com/agrim08/github-readme-stats)
+
+</div>
+
+---
+
+<div align="center">
+
+*`— open to interesting problems and good coffee —`*
+
+</div>
